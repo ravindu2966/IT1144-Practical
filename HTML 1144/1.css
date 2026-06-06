@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+
+
+}
+a{
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: red;
+    font-size: 15px;
+    margin: 5px 30px;
+}
+nav{
+    margin: 0px 30px;
+    padding: 20px;
+}
+
+a:hover{
+    color: blue;
+    transform: matrix3d(5px);
+}
+
+
+
+
+
+/* Search Bar එක */
+.search-container {
+    display: flex;
+}
+
+.search-container input {
+    
+    border: 1px solid #ff7200;
+    border-right: none;
+    color: #0a51cd;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 200px;
+}
+
+.search-container button {
+    background: #ff7200;
+    border: 1px solid #ff7200;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: background 0.3s ease;
+}
+
+.search-container button:hover {
+    background: #e06500;
+}
+
+.login-box {
+    background: rgba(0, 0, 0, 0.75);
+    width: 380px;
+    border-radius: 10px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    
+
+}
+
+.login-box h2 {
+    background: #dfe1df;
+    color: #ff7200;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    background:yellow;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    padding: 10px 5px;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: #3908c1;
+}

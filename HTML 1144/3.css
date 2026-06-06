@@ -1,0 +1,26 @@
+.g{
+    display:flex;
+    align-items: center;
+    text-align: center;
+    justify-content:space-between;
+}
+
+button{
+    padding:15px;
+    color:aqua;
+    border:1px solid rgb(239, 235, 228);
+    margin:10px 15px;
+    background-color: yellow;
+    border-radius:10px;
+    cursor: pointer;
+    transition: transform 0.4s ease-in-out;
+}
+
+button:hover{
+    background-color: rgb(61, 12, 158);
+    transform: scale(1.5);
+}
+
+body{
+    background-color: black;
+}
